@@ -2,7 +2,7 @@
   "crons": [
     {
       "path": "/api/cron/post-news",
-      "schedule": "0 * * * *"
+      "schedule": "0 9 * * *"
     }
   ]
 }

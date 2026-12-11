@@ -1,8 +1,0 @@
-{
-  "crons": [
-    {
-      "path": "/api/cron/post-news",
-      "schedule": "0 * * * *"
-    }
-  ]
-}
